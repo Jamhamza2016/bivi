@@ -1,0 +1,26 @@
+{
+  "name": "Dexter Rat",
+  "version": "9.2.9",
+  "description": "",
+  "main": "dexter-start.js",
+  "engines": {
+    "node": "16.13.2"
+  },
+  "scripts": {
+    "start": "node dexter-start.js"
+  },
+  "author": "Dexter",
+  "license": "GPL-3.0",
+  "dependencies": {
+    "node-telegram-bot-api": "0.66.0",
+    "ws": "latest",
+    "uuid": "8.3.2",
+    "http": "latest",
+    "pino": "8.1.0",
+    "phone": "3.1.30",
+    "body-parser": "1.20.1",
+    "axios": "latest",
+    "express": "4.18.1",
+    "multer": "latest"
+  }
+}
